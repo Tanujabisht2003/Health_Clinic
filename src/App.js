@@ -2197,7 +2197,160 @@ function App() {
             </div>
           </div>
         </div>
-        {/* <img src={pic33} alt='' style={{height:'40px',width:'208px'}} /> */}
+        <div
+          style={{
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            height: '202px',
+            // width:'1440px',
+            backgroundColor: '#E7E6E6',
+          }}
+        >
+          <div
+            style={{
+              display: 'flex',
+              height: '152px',
+              width: '1370px',
+              justifyContent: 'center',
+              flexDirection: 'column',
+              backgroundColor: '#E7E6E6',
+              gap: '3%',
+            }}
+          >
+            <div
+              style={{
+                height: '48px',
+                width: '1370px',
+                display: 'flex',
+                flexDirection: 'column',
+                justifyContent: 'center',
+                alignItems: 'center',
+              }}
+            >
+              <p
+                style={{
+                  height: '32px',
+                  width: '600px',
+                  display: 'flex',
+                  justifyContent: 'center',
+                  alignItems: 'center',
+                  color: '#5C5C5C',
+                  fontWeight: '400',
+                  fontFamily: 'Inter',
+                  fontSize: '15.5px',
+                  lineHeight: '24px',
+                }}
+              >
+                These statements have not been evaluated by the Food and Drug
+                Administration.
+              </p>
+              <p
+                style={{
+                  height: '28px',
+                  width: '800px',
+                  display: 'flex',
+                  justifyContent: 'center',
+                  alignItems: 'center',
+                  color: '#5C5C5C',
+                  fontWeight: '400',
+                  fontFamily: 'Inter',
+                  fontSize: '15.5px',
+                  lineHeight: '24px',
+                }}
+              >
+                These products are not intended to diagnose,treat, cure or
+                prevent any disease. Individual results may vary.
+              </p>
+            </div>
+            <div
+              style={{
+                // alignItems: 'center',
+                display: 'flex',
+                justifyContent: 'center',
+              }}
+            >
+              <img
+                src={pic33}
+                alt=''
+                style={{
+                  height: '36px',
+                  width: '255px',
+                  alignItems: 'center',
+                  display: 'flex',
+                  justifyContent: 'center',
+                }}
+              />
+            </div>
+            <div
+              style={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                marginTop: '2%',
+              }}
+            >
+              <div>
+                <p
+                  style={{
+                    color: '#434343',
+                    fontWeight: '400',
+                    fontFamily: 'Inter',
+                    fontSize: '15.5px',
+                    lineHeight: '20px',
+                  }}
+                >
+                  © 2025, Health Desk Clinic. All Rights Reserved.
+                </p>
+              </div>
+              <div
+                style={{
+                  display: 'flex',
+                  width:'437.29px',
+                  color: '#434343',
+                  fontWeight: '400',
+                  fontFamily: 'Inter',
+                  fontSize: '15.88px',
+                  lineHeight: '20px',
+                  gap: '2%',
+                }}
+              >
+                <div>
+                  <p>Terms And Conditions</p>
+                </div>
+                <div
+                  style={{
+                    height: '20px',
+                    width: '15px',
+                    color: '#434343',
+                    alignItems: 'center',
+                    display: 'flex',
+                    justifyContent: 'center',
+                  }}
+                >
+                  |
+                </div>
+                <div>
+                  <p>Privacy Policy</p>
+                </div>
+                <div
+                  style={{
+                    height: '20px',
+                    width: '15px',
+                    color: '#434343',
+                    alignItems: 'center',
+                    display: 'flex',
+                    justifyContent: 'center',
+                  }}
+                >
+                  |
+                </div>
+                <div>
+                  <p>Contact Us</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   );
